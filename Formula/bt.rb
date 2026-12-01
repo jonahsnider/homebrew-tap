@@ -1,8 +1,8 @@
 class Bt < Formula
   desc "Braintrust command-line interface"
   homepage "https://www.braintrust.dev/docs/reference/cli"
-  url "https://github.com/braintrustdata/bt/releases/download/v0.33.0/source.tar.gz"
-  sha256 "785870fc902da8002c033435e832ba2c0552b092b7a6ca8255e514375f233ae2"
+  url "https://github.com/braintrustdata/bt/releases/download/v0.34.0/source.tar.gz"
+  sha256 "947358b37aa0ecbe28ef6bb47bba121922b4de3091e08902a26686f69417a843"
   license "Apache-2.0"
   head "https://github.com/braintrustdata/bt.git", branch: "main"
 
