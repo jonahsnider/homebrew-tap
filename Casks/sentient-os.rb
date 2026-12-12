@@ -1,6 +1,6 @@
 cask "sentient-os" do
-  version "3.2.7"
-  sha256 "f58af5b07e1a9afaa6d921a4e18023656dd32c4211690e0fd54034c8ca978085"
+  version "3.2.9"
+  sha256 "de95472b35c5e2f0d5ed02318ba73a3edbb3e10b2f6ce6d0eb3ce197be5fe32f"
 
   url "https://github.com/Sentient-OS-Labs/sentient-os/releases/download/#{version}/SentientOS-#{version}.dmg"
   name "Sentient OS"
