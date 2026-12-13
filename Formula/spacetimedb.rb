@@ -1,8 +1,8 @@
 class Spacetimedb < Formula
   desc "Database that is also a server"
   homepage "https://spacetimedb.com/"
-  url "https://github.com/clockworklabs/SpacetimeDB/archive/refs/tags/v2.16.0.tar.gz"
-  sha256 "35b16ea824da4cdd01edc170a2b1858f95b9bb245f17d5ead959acc5fc4ced97"
+  url "https://github.com/clockworklabs/SpacetimeDB/archive/refs/tags/v2.18.0.tar.gz"
+  sha256 "9db77defa0694aa873438fea06a8ff4a701be03c0e2e5cae882441b3aa3f9b81"
   license "BUSL-1.1"
   head "https://github.com/clockworklabs/SpacetimeDB.git", branch: "master"
 
