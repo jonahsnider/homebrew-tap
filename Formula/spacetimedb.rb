@@ -1,8 +1,8 @@
 class Spacetimedb < Formula
   desc "Database that is also a server"
   homepage "https://spacetimedb.com/"
-  url "https://github.com/clockworklabs/SpacetimeDB/archive/refs/tags/v2.15.0.tar.gz"
-  sha256 "32d3e0ce8c411124bc95db3b1bbaf9629ed24d3a84e7ae73bbe19c863db06e2d"
+  url "https://github.com/clockworklabs/SpacetimeDB/archive/refs/tags/v2.18.0.tar.gz"
+  sha256 "9db77defa0694aa873438fea06a8ff4a701be03c0e2e5cae882441b3aa3f9b81"
   license "BUSL-1.1"
   head "https://github.com/clockworklabs/SpacetimeDB.git", branch: "master"
 
@@ -12,8 +12,8 @@ class Spacetimedb < Formula
   end
 
   bottle do
-    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/spacetimedb-2.15.0"
-    sha256 cellar: :any, arm64_tahoe: "d57980f50ab15066ede7a305ab8901e02292ef1ffa057081cc11e653f545b215"
+    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/spacetimedb-2.18.0"
+    sha256 cellar: :any, arm64_tahoe: "a675f0cbd4cd9da54be717173f2d6678bfcc11d329694bb634215a765504201f"
   end
 
   depends_on "pkgconf" => :build
