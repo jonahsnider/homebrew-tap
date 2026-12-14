@@ -12,9 +12,9 @@ class Bt < Formula
   end
 
   bottle do
-    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/bt-0.35.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "0827a05a4fd5d62cb99a58a8b9d628ce7c9f84a2bf5759c46a93988de3c78ead"
-    sha256 cellar: :any,                 x86_64_linux: "f7972bfd2d173fbad3279d1c90923dd861a86f04e5d1cd78a306fc323728ffcf"
+    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/bt-0.36.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "0698136db503aa2e99db3b839484c6858a88aefd929c074ce4dc99c6d14cbf75"
+    sha256 cellar: :any,                 x86_64_linux: "096cb6f835bd02495bc0afb5924283388e2b7260db990446f46b08f344dcd417"
   end
 
   depends_on "node" => :build
