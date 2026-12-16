@@ -12,8 +12,8 @@ class Spacetimedb < Formula
   end
 
   bottle do
-    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/spacetimedb-2.18.0"
-    sha256 cellar: :any, arm64_tahoe: "a675f0cbd4cd9da54be717173f2d6678bfcc11d329694bb634215a765504201f"
+    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/spacetimedb-2.19.0"
+    sha256 cellar: :any, arm64_tahoe: "6d46b3a94de38fece9919bbf350524522503edfce2cafd3db35ae0dac9f8bc33"
   end
 
   depends_on "pkgconf" => :build
