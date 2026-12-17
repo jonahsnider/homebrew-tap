@@ -1,8 +1,8 @@
 class Bt < Formula
   desc "Braintrust command-line interface"
   homepage "https://www.braintrust.dev/docs/reference/cli"
-  url "https://github.com/braintrustdata/bt/releases/download/v0.36.0/source.tar.gz"
-  sha256 "7f8aa74f4f8b658a05ac4a7891dbe0d5e169de4e00aa4cf0ba5836ccccad870d"
+  url "https://github.com/braintrustdata/bt/releases/download/v0.37.0/source.tar.gz"
+  sha256 "4386e309c04ddd02b3bf9776f0660c0f6b3c17524fdca0b383abd625f9a8ce90"
   license "Apache-2.0"
   head "https://github.com/braintrustdata/bt.git", branch: "main"
 
@@ -12,9 +12,9 @@ class Bt < Formula
   end
 
   bottle do
-    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/bt-0.36.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "0698136db503aa2e99db3b839484c6858a88aefd929c074ce4dc99c6d14cbf75"
-    sha256 cellar: :any,                 x86_64_linux: "096cb6f835bd02495bc0afb5924283388e2b7260db990446f46b08f344dcd417"
+    root_url "https://github.com/jonahsnider/homebrew-tap/releases/download/bt-0.37.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "e45f3368e753b27289f380d3f7b679397b271af1f4f1392b198d58ebe21c410d"
+    sha256 cellar: :any,                 x86_64_linux: "0e52809569dbe948389e05cc446c1b54847ef1e5481af5784bf2e5e09c326a63"
   end
 
   depends_on "node" => :build
